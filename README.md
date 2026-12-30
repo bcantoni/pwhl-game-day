@@ -1,10 +1,14 @@
-# pwhl-game-day
+# PWHL Game Day
 
 PWHL game-day sheet generator. Makes a printable three-page sheet for a San Jose Sea Lions game:
 
 1. Game details, both teams' records, player stats, officials and that day's PWHL schedule
 2. Both rosters, injured players and active scoring streaks
 3. Both teams' season schedules and results (no pre-season games)
+
+Sample PDF game-day sheet:
+
+<img alt="Sample game-day PDF for Sea Lions" src="image.png" width="700" />
 
 ## Usage
 
