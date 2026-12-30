@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Game-day sheets and cached box scores
+/output/
+/.cache/
