@@ -49,3 +49,7 @@ Finished box scores are kept in `.cache/`, which is safe to delete.
 ```
 python -m unittest
 ```
+
+## Credits
+
+Built with [Claude Code](https://claude.com/claude-code) using Claude Opus 5.6.
