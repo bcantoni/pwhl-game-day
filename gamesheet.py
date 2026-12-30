@@ -713,7 +713,7 @@ def footer(sheet, note):
     stamp = f"{format_date(made.date())}, {made.hour % 12 or 12}:{made:%M %p} Pacific"
     return (f"<footer>{esc(note)} Data as of {stamp}.<br>Unofficial sheet. Official statistics "
             "provided by Professional Women's Hockey League, powered by HockeyTech.com. "
-            "Injuries: magicsheet.ca.</footer>")
+            "Injuries: magicsheet.ca.<br>Created by <strong>Brian Cantoni</strong> brian@cantoni.org.</footer>")
 
 
 def streak_lines(entries, kind):
